@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подорож до Карпат</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f5f3;
+            color: #222;
+        }
+
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                        url("https://upload.wikimedia.org/wikipedia/commons/4/4f/Carpathians.jpg");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        header h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 20px;
+            margin-top: 15px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            color: #2f6b3f;
+        }
+
+        .image {
+            width: 100%;
+            border-radius: 16px;
+            margin-top: 15px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 24px;
+            background: #2f6b3f;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #1f4729;
+        }
+
+        footer {
+            text-align: center;
+            background: #1f2d24;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Подорож до Карпат</h1>
+        <p>Гори, свіже повітря та найкращі краєвиди України</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Про Карпати</h2>
+            <p>
+                Карпати — це один із наймальовничіших регіонів України. 
+                Тут можна побачити величні гори, густі ліси, чисті річки 
+                та традиційні українські села.
+            </p>
+            <p>
+                Цей регіон ідеально підходить для активного відпочинку, 
+                піших маршрутів, фотозйомки та знайомства з культурою Західної України.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Краєвид Карпат</h2>
+            <img 
+                class="image"
+                src="karpary.jpg" 
+                alt="Карпати"
+            >
+        </section>
+
+        <section class="card">
+            <h2>Дізнатися більше</h2>
+            <p>
+                Більше інформації про Карпати можна знайти на зовнішньому ресурсі.
+            </p>
+
+            <a 
+                class="button" 
+                href="https://uk.wikipedia.org/wiki/Карпати" 
+                target="_blank">
+                Перейти на Wikipedia
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Лабораторна робота №10 — Git та GitHub</p>
+    </footer>
+
+</body>
+</html>
